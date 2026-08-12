@@ -1,0 +1,14 @@
+{
+  "PackageName": "PSM-ThickClient-Generic",
+  "ClientApp": "PSM-ThickClient-Generic.exe",
+  "Components": [
+    {
+      "Source": "PSM-ThickClient-Generic.exe",
+      "Target": "PSM-ThickClient-Generic.exe"
+    },
+    {
+      "Source": "PSMDispatcherUtils.dll",
+      "Target": "PSMDispatcherUtils.dll"
+    }
+  ]
+}

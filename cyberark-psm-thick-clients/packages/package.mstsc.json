@@ -1,0 +1,15 @@
+{
+  "PackageName": "PSM-ThickClient-MSTSC",
+  "ClientApp": "PSM-ThickClient-MSTSC.exe",
+  "Components": [
+    {
+      "Source": "PSM-ThickClient-MSTSC.exe",
+      "Target": "PSM-ThickClient-MSTSC.exe"
+    },
+    {
+      "Source": "PSMDispatcherUtils.dll",
+      "Target": "PSMDispatcherUtils.dll"
+    }
+  ],
+  "Notes": "Prefer OOB PSM-RDP unless custom RDP behavior is required."
+}

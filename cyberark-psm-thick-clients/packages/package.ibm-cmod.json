@@ -1,0 +1,15 @@
+{
+  "PackageName": "PSM-ThickClient-IBM-CMOD",
+  "ClientApp": "PSM-ThickClient-IBM-CMOD.exe",
+  "Components": [
+    {
+      "Source": "PSM-ThickClient-IBM-CMOD.exe",
+      "Target": "PSM-ThickClient-IBM-CMOD.exe"
+    },
+    {
+      "Source": "PSMDispatcherUtils.dll",
+      "Target": "PSMDispatcherUtils.dll"
+    }
+  ],
+  "Notes": "Align ClientApp path with PVWA Target Settings > Client Specific > ClientApp / ClientDispatcher."
+}

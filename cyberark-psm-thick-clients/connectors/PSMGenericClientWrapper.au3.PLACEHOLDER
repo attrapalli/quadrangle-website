@@ -1,0 +1,12 @@
+;============================================================
+; PLACEHOLDER — do not use in production
+;
+; Copy the real file from your PSM server:
+;   <PSM Install>\Components\PSMGenericClientWrapper.au3
+;
+; Place it next to each dispatcher you compile, or keep a single
+; copy under cyberark-psm-thick-clients/connectors/ and adjust
+; #include paths.
+;
+; CyberArk owns this wrapper. Do not modify it.
+;============================================================

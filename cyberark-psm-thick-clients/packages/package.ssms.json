@@ -1,0 +1,15 @@
+{
+  "PackageName": "PSM-ThickClient-SSMS",
+  "ClientApp": "PSM-ThickClient-SSMS.exe",
+  "Components": [
+    {
+      "Source": "PSM-ThickClient-SSMS.exe",
+      "Target": "PSM-ThickClient-SSMS.exe"
+    },
+    {
+      "Source": "PSMDispatcherUtils.dll",
+      "Target": "PSMDispatcherUtils.dll"
+    }
+  ],
+  "Notes": "Build the exe from connectors/ssms, then place PSMDispatcherUtils.dll from PSM Components into the package folder before import/deploy."
+}

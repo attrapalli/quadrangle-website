@@ -1,0 +1,8 @@
+# CyberArk proprietary runtime / wrapper — copy from PSM Components locally
+**/PSMGenericClientWrapper.au3
+**/PSMDispatcherUtils.dll
+**/PSMGenericClientDriver*
+
+# Compiled dispatchers
+**/*.exe
+**/BackUp/

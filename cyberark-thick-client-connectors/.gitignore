@@ -1,0 +1,13 @@
+# Compiled dispatcher output (build locally)
+dist/
+
+# Real CyberArk binaries / wrapper copied from PSM — keep out of git if your policy requires it
+lib/PSMDispatcherUtils.dll
+lib/PSMDispatcherUtils*.dll
+# Uncomment to also ignore a replaced real wrapper:
+# lib/PSMGenericClientWrapper.au3
+
+# Editor / OS junk
+*.bak
+Thumbs.db
+Desktop.ini

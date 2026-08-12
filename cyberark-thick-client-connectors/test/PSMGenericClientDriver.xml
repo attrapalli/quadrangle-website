@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Local debug driver for CyberArk PSMGenericClientDriver.
+  Place beside the driver / DLL per CyberArk Universal Connector docs.
+  Replace values with non-production lab credentials only.
+-->
+<PSMGenericClientDriver>
+  <Functions>
+    <Function Name="SendPID" Return="Success" />
+    <Function Name="MapTSDrives" Return="Success" />
+    <Function Name="GetSessionPropertyBufferLength" Return="Success" />
+    <Function Name="GetSessionProperty" Return="Success" />
+    <Function Name="LogWrite" Return="Success" />
+  </Functions>
+  <SessionProperties>
+    <SessionProperty Name="SessionUUID" Value="00000000-0000-0000-0000-000000000001" />
+    <SessionProperty Name="Username" Value="lab_user" />
+    <SessionProperty Name="Address" Value="10.10.10.10" />
+    <SessionProperty Name="Password" Value="ReplaceMe-LabOnly" />
+    <SessionProperty Name="Port" Value="1433" />
+    <SessionProperty Name="LogonDomain" Value="LAB" />
+    <SessionProperty Name="Database" Value="master" />
+    <SessionProperty Name="HostName" Value="cmod-lab.example.local" />
+  </SessionProperties>
+</PSMGenericClientDriver>

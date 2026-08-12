@@ -9,7 +9,7 @@
 
 ## Required CyberArk files (not in git)
 
-Copy from `\<PSM\>\Components\` into this folder (or beside each script):
+Copy from `\<PSM\>\Components\` into **this** `connectors/` folder (scripts `#include "..\PSMGenericClientWrapper.au3"`):
 
 - `PSMGenericClientWrapper.au3` — **required to compile / run**
 - `PSMDispatcherUtils.dll` — required at runtime / in package

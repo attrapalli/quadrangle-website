@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Copy to PSMGenericClientDriver.xml beside your .au3 for local tests.
+  NEVER commit real passwords. Values below are placeholders only.
+-->
+<PSMGenericClientDriver>
+  <Functions>
+    <Function Name="SendPID" Return="Success" />
+    <Function Name="MapTSDrives" Return="Success" />
+    <Function Name="GetSessionPropertyBufferLength" Return="Success" />
+    <Function Name="GetSessionProperty" Return="Success" />
+    <Function Name="LogWrite" Return="Success" />
+  </Functions>
+  <SessionProperties>
+    <SessionProperty Name="SessionUUID" Value="00000000-0000-0000-0000-000000000001" />
+    <SessionProperty Name="Username" Value="test_user" />
+    <SessionProperty Name="Address" Value="app-server.example.local" />
+    <SessionProperty Name="Password" Value="REPLACE_ME" />
+    <!-- Optional / client-specific -->
+    <SessionProperty Name="Database" Value="master" />
+    <SessionProperty Name="Port" Value="1433" />
+    <SessionProperty Name="LogonDomain" Value="EXAMPLE" />
+    <SessionProperty Name="CMODFolder" Value="DefaultFolder" />
+  </SessionProperties>
+</PSMGenericClientDriver>

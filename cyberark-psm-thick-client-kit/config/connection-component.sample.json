@@ -1,0 +1,51 @@
+{
+  "description": "Checklist values to mirror when creating PVWA Connection Components. Not imported by CyberArk directly.",
+  "connectionComponents": [
+    {
+      "id": "PSM-GenericThickClient",
+      "displayName": "Generic Thick Client",
+      "clientDispatcher": "{PSMComponentsFolder}\\PSM-GenericThickClient.exe",
+      "requiredProperties": ["Address", "Username", "Password"],
+      "optionalProperties": [],
+      "notes": "Start here for any new Win32 client."
+    },
+    {
+      "id": "PSM-MSTSC-Custom",
+      "displayName": "MSTSC (Custom)",
+      "clientDispatcher": "{PSMComponentsFolder}\\PSM-MSTSC.exe",
+      "requiredProperties": ["Address", "Username", "Password"],
+      "optionalProperties": ["LogonDomain"],
+      "notes": "Prefer OOB PSM-RDP unless you need custom UI handling."
+    },
+    {
+      "id": "PSM-SSMS",
+      "displayName": "SQL Server Management Studio",
+      "clientDispatcher": "{PSMComponentsFolder}\\PSM-SSMS.exe",
+      "requiredProperties": ["Address", "Username", "Password"],
+      "optionalProperties": ["Database", "Port"],
+      "applocker": [
+        "Ssms.exe",
+        "PSM-SSMS.exe"
+      ],
+      "notes": "Install same SSMS build on all PSM servers."
+    },
+    {
+      "id": "PSM-IBM-CMOD",
+      "displayName": "IBM Content Manager OnDemand",
+      "clientDispatcher": "{PSMComponentsFolder}\\PSM-IBM-CMOD.exe",
+      "requiredProperties": ["Address", "Username", "Password"],
+      "optionalProperties": ["CMODFolder"],
+      "applocker": [
+        "ondemand.exe",
+        "PSM-IBM-CMOD.exe",
+        "(any bundled JRE if used)"
+      ],
+      "notes": "Validate logon window title/controls per CMOD client version."
+    }
+  ],
+  "platformHints": {
+    "duplicateFrom": "PSM-VNCClientSample or your org's AutoIt sample CC",
+    "enableOnPlatform": true,
+    "html5Compatible": "Usually yes once SendPID succeeds and client is keyboard/mouse usable over PSM RDP channel"
+  }
+}

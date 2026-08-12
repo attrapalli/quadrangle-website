@@ -1,0 +1,11 @@
+{
+  "PackageName": "PSM-IBM-CMOD",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Program Files (x86)\\IBM\\OnDemand Client\\arswww.exe"
+    },
+    {
+      "Path": "C:\\Program Files (x86)\\CyberArk\\PSM\\Components\\Connectors\\PSM-IBM-CMOD\\PSM-IBM-CMOD.exe"
+    }
+  ]
+}

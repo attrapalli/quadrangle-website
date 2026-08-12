@@ -1,5 +1,14 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## CyberArk PSM thick-client connectors
+
+Custom **Universal Connector** (AutoIt) toolkit for thick clients (SSMS, IBM CMOD, MSTSC exceptions, generic Win32):
+
+- Kit: [`cyberark-psm-thick-clients/`](./cyberark-psm-thick-clients/)
+- Interactive builder: [`/psm-connectors`](./app/psm-connectors/)
+
+Web applications can use CyberArk’s out-of-the-box web connection components; thick clients need this AutoIt path.
+
 ## Getting Started
 
 First, run the development server:

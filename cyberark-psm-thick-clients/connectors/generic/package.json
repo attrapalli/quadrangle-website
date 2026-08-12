@@ -1,0 +1,11 @@
+{
+  "PackageName": "PSM-GenericThickClient",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Program Files\\Vendor\\Product\\client.exe"
+    },
+    {
+      "Path": "C:\\Program Files (x86)\\CyberArk\\PSM\\Components\\Connectors\\PSM-GenericThickClient\\PSM-GenericThickClient.exe"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "PackageName": "PSM-SSMS",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Program Files (x86)\\Microsoft SQL Server Management Studio 19\\Common7\\IDE\\Ssms.exe"
+    },
+    {
+      "Path": "C:\\Program Files (x86)\\CyberArk\\PSM\\Components\\Connectors\\PSM-SSMS\\PSM-SSMS.exe"
+    }
+  ]
+}

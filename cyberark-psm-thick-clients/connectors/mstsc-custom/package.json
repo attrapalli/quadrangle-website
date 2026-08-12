@@ -1,0 +1,14 @@
+{
+  "PackageName": "PSM-MSTSC-Custom",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Windows\\System32\\mstsc.exe"
+    },
+    {
+      "Path": "C:\\Windows\\System32\\cmdkey.exe"
+    },
+    {
+      "Path": "C:\\Program Files (x86)\\CyberArk\\PSM\\Components\\Connectors\\PSM-MSTSC-Custom\\PSM-MSTSC-Custom.exe"
+    }
+  ]
+}

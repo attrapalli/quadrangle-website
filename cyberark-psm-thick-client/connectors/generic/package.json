@@ -1,0 +1,8 @@
+{
+  "PackageName": "PSM-GenericThickClient",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Program Files\\Vendor\\App\\app.exe"
+    }
+  ]
+}

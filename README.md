@@ -1,5 +1,14 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## CyberArk PSM thick-client solution
+
+Reusable AutoIt Universal Connector kit for thick clients (SSMS, MSTSC, IBM CMOD, generic):
+
+- Toolkit: [`cyberark-psm-thick-client/`](./cyberark-psm-thick-client/README.md)
+- Web generator: [`/psm-connector-builder`](./app/psm-connector-builder)
+
+Web apps continue to use CyberArk’s out-of-box PGU / WebApp framework; this kit covers desktop EXE login automation.
+
 ## Getting Started
 
 First, run the development server:

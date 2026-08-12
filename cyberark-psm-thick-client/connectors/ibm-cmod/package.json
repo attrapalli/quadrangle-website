@@ -1,0 +1,8 @@
+{
+  "PackageName": "PSM-CMOD",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Program Files\\IBM\\OnDemand Client\\V10.5\\arsw32.exe"
+    }
+  ]
+}

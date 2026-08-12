@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<PSMGenericClientDriver>
+  <Functions>
+    <Function Name="SendPID" Return="Success" />
+    <Function Name="MapTSDrives" Return="Success" />
+    <Function Name="GetSessionPropertyBufferLength" Return="Success" />
+    <Function Name="GetSessionProperty" Return="Success" />
+    <Function Name="LogWrite" Return="Success" />
+  </Functions>
+  <SessionProperties>
+    <SessionProperty Name="SessionUUID" Value="00000000-0000-0000-0000-000000000001" />
+    <SessionProperty Name="Username" Value="lab_user" />
+    <SessionProperty Name="Address" Value="lab-target.local" />
+    <SessionProperty Name="Password" Value="ChangeMe-LabOnly!" />
+    <SessionProperty Name="Port" Value="3389" />
+    <SessionProperty Name="Authentication" Value="SQL" />
+    <SessionProperty Name="AuthMode" Value="CLI" />
+    <SessionProperty Name="ClientExecutable" Value="C:\Windows\System32\notepad.exe" />
+  </SessionProperties>
+</PSMGenericClientDriver>

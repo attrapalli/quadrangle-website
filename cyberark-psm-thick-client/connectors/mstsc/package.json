@@ -1,0 +1,8 @@
+{
+  "PackageName": "PSM-MSTSC",
+  "ClientAppPaths": [
+    {
+      "Path": "C:\\Windows\\System32\\mstsc.exe"
+    }
+  ]
+}
